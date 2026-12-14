@@ -112,6 +112,35 @@
         "gcc-base",
         "release-base"
       ]
+    },
+    {
+      "name": "cp2-base",
+      "hidden": true,
+      "inherits": [
+        "base",
+        "ninja-base"
+      ],
+      "cacheVariables": {
+        "VCPKG_CHAINLOAD_TOOLCHAIN_FILE": "$env{CP2_ROOT}/share/cp2/cmake/toolchains/clang-cxx26.cmake",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-clang-cxx26",
+        "VCPKG_OVERLAY_TRIPLETS": "${sourceDir}/cmake/triplets",
+        "CMAKE_PREFIX_PATH": "$env{CP2_ROOT}",
+        "LBS_ENABLE_CP2": true
+      }
+    },
+    {
+      "name": "cp2_debug",
+      "inherits": [
+        "cp2-base",
+        "debug-base"
+      ]
+    },
+    {
+      "name": "cp2_release",
+      "inherits": [
+        "cp2-base",
+        "release-base"
+      ]
     }
   ]
 }

@@ -1,0 +1,26 @@
+enter side 0
+enter side 1
+enter side 2
+enter side 3
+[["itemize"], ["exacerbating"]]
+[["magnetize"], ["exacerbate"]]
+[["magnetize"], ["exacerbating"]]
+[["maize"], ["exacerbating"]]
+[["maximize"], ["exacerbating"]]
+[["mercerize"], ["exacerbating"]]
+[["minimize"], ["exacerbating"]]
+[["next"], ["tzetze"], ["embracing"]]
+[["nim"], ["maize"], ["exacerbating"]]
+[["nim"], ["maximize"], ["exacerbating"]]
+[["nim"], ["mercerize"], ["exacerbating"]]
+[["zeta"], ["abaci"], ["intermixing"]]
+[["zeta"], ["acerbate"], ["examining"]]
+[["zeta"], ["amerce"], ["exacerbating"]]
+[["zeta"], ["amice"], ["exacerbating"]]
+[["zeta"], ["amirate"], ["exacerbating"]]
+[["zeta"], ["axe"], ["embracing"]]
+[["zig"], ["game"], ["exacerbating"]]
+[["zig"], ["gamete"], ["exacerbating"]]
+[["zig"], ["gamine"], ["exacerbate"]]
+
+Press Enter to continue . . .

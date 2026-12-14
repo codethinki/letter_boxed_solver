@@ -1,0 +1,3 @@
+// Placeholder so the c+2 library has a source until the first file is ported.
+// Delete it once a real .cp2 / .hp2 file is here.
+#edition 2027

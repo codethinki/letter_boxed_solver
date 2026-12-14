@@ -18,6 +18,7 @@
 #define CTH_LOG_LEVEL CTH_LOG_LEVEL_ALL
 #endif
 
+#include <exception>
 #include <mutex>
 #include <string>
 #include <utility>

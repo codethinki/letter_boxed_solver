@@ -9,6 +9,7 @@ target_include_directories(
         PRIVATE src 
 )
 target_link_libraries(lbs_solver_runner PRIVATE lbs_solver::solver)
+lbs_copy_cxx_runtime(lbs_solver_runner)
 
 cth_target_set_constexpr_steps(lbs_solver_runner 1000000000)
 
@@ -22,3 +23,4 @@ cth_target_enable_build_cache(lbs_solver_bench OPTIONAL)
 find_package(benchmark CONFIG REQUIRED)
 
 target_link_libraries(lbs_solver_bench PRIVATE lbs_solver::solver benchmark::benchmark)
+lbs_copy_cxx_runtime(lbs_solver_bench)

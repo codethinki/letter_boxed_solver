@@ -1,0 +1,7 @@
+# c+2 part of the solver library: ported files live here (rules: cp2 skill / cp2 mcp).
+[project]
+name = "lbs_solver"
+edition = 2027
+
+[static]
+name = "lbs_solver_cp2"   # sources: every *.cp2 / *.hp2 in this directory

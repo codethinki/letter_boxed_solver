@@ -13,6 +13,11 @@ target_include_directories(
 find_package(GTest CONFIG REQUIRED)
 
 target_link_libraries(lbs_solver_tests PRIVATE GTest::gtest_main lbs_solver::solver)
+lbs_copy_cxx_runtime(lbs_solver_tests)
+
+# gtest-port.h still uses std::wstring_convert, removed from libc++ in C++26.
+target_compile_definitions(lbs_solver_tests PRIVATE
+  _LIBCPP_ENABLE_CXX26_REMOVED_WSTRING_CONVERT _LIBCPP_ENABLE_CXX26_REMOVED_CODECVT)
 
 include(GoogleTest)
 gtest_discover_tests(lbs_solver_tests)
