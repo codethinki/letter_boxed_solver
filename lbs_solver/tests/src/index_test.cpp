@@ -42,6 +42,22 @@ TEST(Index, ctor) {
 
 }
 
+// a letter outside the box has no bit: its words are dropped, also when they have a single letter
+TEST(Index, letters_outside_the_box) {
+    constexpr std::string_view wordList{"a,q,aq,qa,ab"};
+    auto const compressionIndex = gen_compression_index("axxbyyczzzzz");
+
+    auto const& [actualWords, actualWordHashes] = filter_and_hash(
+        compressionIndex,
+        wordList,
+        word_ends(wordList, ',')
+    );
+
+    EXPECT_EQ(actualWords, (std::vector<std::string_view>{"a", "ab"}));
+    EXPECT_EQ(actualWordHashes.size(), actualWords.size());
+    EXPECT_EQ(bit_flag('q', compressionIndex), 0);
+}
+
 namespace {
     std::vector<size_t> scalar_word_ends(std::string_view data, char separator) {
         std::vector<size_t> wordEnds{};

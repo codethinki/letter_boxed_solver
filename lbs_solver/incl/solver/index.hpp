@@ -247,7 +247,8 @@ namespace lbs {
                     break;
             }
 
-            if(i == size) {
+            // no bits: a single letter outside the box
+            if(i == size && wordHash != 0) {
                 out.words.push_back(word);
                 out.wordHashes.push_back(wordHash);
             }
