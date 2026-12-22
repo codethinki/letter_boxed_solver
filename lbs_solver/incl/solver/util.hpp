@@ -34,7 +34,9 @@ using compression_index_t = std::array<char_mask_t, CHARACTERS>;
 using box_chars_view_t = std::span<char const, BOX_CHARS>;
 
 [[nodiscard]] constexpr char_mask_t bit_flag(char c, compression_index_t const& flags) {
-    return char_mask_t{1} << flags[idx(c)];
+    auto const index = flags[idx(c)];
+    // a letter outside the box has no bit (shifting by INVALID_CHAR_FLAG is undefined behavior)
+    return index == INVALID_CHAR_FLAG ? char_mask_t{0} : char_mask_t{1} << index;
 }
 
 
